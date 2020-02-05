@@ -4,7 +4,7 @@ At first, you need to know that our game is based on our previous project- Graph
 
 here's a link to Graphs project-
 
-https://github.com/OrianHindi/Graphs
+https://github.com/Omriyonatani/Graphs
 
 you can to read in short in "First, you need to know", about the base project.
 
